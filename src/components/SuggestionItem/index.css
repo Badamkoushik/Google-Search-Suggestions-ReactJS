@@ -1,0 +1,18 @@
+/* Write your CSS here */
+
+* {
+  box-sizing: border-box;
+}
+
+.list-container {
+  display: flex;
+  flex-direction: row;
+  list-style-type: none;
+  margin-bottom: 0px;
+  cursor: pointer;
+}
+.arrow-image {
+  height: 25px;
+  width: 25px;
+  margin: auto;
+}
